@@ -1,0 +1,51 @@
+# env
+venv/
+.venv/
+env/
+ENV/
+HyperionDev/
+
+# cache
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE & Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+#
+.docker/
+docker-data/
+postgres-data/
+redis-data/
+
+# Logs
+*.log
+logs/
+*.checkpoint
+.pytest_cache/
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Environment Variables
+.env
+.env.local
+.env.development
+.env.production
